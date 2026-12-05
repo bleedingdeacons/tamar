@@ -5,7 +5,7 @@
  * Description: Call forwarding for Tamar Telecommunications' control panel. Implements the Beacon library's CallForwardingService contract by reading and writing the hunt-group editor at /phonedivert/huntgroup, and provides the forwarding roles and the optional forwarding REST API.
  * Version: 1.12.3
  * Requires at least: 6.1
- * Requires PHP: 8.4
+ * Requires PHP: 8.6
  * GitHub Plugin URI: https://github.com/bleedingdeacons/tamar
  * GitHub Branch: main
  * Author: The Bleeding Deacons
