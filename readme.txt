@@ -5,7 +5,7 @@ Requires at least: 6.1
 Tested up to: 7.1.1
 Stable tag: 1.12.3
 Build date: 2026/12/05 21:58:47
-Requires PHP: 8.4
+Requires PHP: 8.6
 License: MIT (Modified — No Resale)
 
 Call forwarding for Tamar Telecommunications' control panel. Reads and writes the hunt-group editor at /phonedivert/huntgroup.
