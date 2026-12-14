@@ -10,8 +10,10 @@ if (!defined('ABSPATH')) {
 
 /**
  * Safe logging trait — silently no-ops if the shared logger mu-plugin
- * (deployed by Sentinel) is not available. Local copy so it resolves
- * via this plugin's own autoloader.
+ * (deployed by Sentinel) is not available.
+ *
+ * Tamar does not require Unity, so it carries this copy of
+ * Unity\Logger\HasLogger. Keep the methods the two offer the same.
  */
 trait HasLogger
 {
@@ -32,6 +34,24 @@ trait HasLogger
     }
 
     /** @param array<string, mixed> $context */
+    public static function logEmergency(string $message, array $context = []): void
+    {
+        static::log()?->emergency($message, $context);
+    }
+
+    /** @param array<string, mixed> $context */
+    public static function logAlert(string $message, array $context = []): void
+    {
+        static::log()?->alert($message, $context);
+    }
+
+    /** @param array<string, mixed> $context */
+    public static function logCritical(string $message, array $context = []): void
+    {
+        static::log()?->critical($message, $context);
+    }
+
+    /** @param array<string, mixed> $context */
     public static function logError(string $message, array $context = []): void
     {
         static::log()?->error($message, $context);
@@ -41,6 +61,12 @@ trait HasLogger
     public static function logWarning(string $message, array $context = []): void
     {
         static::log()?->warning($message, $context);
+    }
+
+    /** @param array<string, mixed> $context */
+    public static function logNotice(string $message, array $context = []): void
+    {
+        static::log()?->notice($message, $context);
     }
 
     /** @param array<string, mixed> $context */
