@@ -32,8 +32,8 @@ parameters:
         - tests
     bootstrapFiles:
         - vendor/autoload.php
-    # Sentinel is an optional runtime dependency: HasLogger degrades to
-    # error_log() when it is absent. Scanning its source makes
+    # Sentinel is an optional runtime dependency: HasLogger drops its
+    # lines when it is absent. Scanning its source makes
     # Sentinel_Log_Channel resolvable without requiring it via composer.
     # sentinel-logger.php is not PSR-4 compliant and composer skips it when
     # generating autoload rules, so scanDirectories (which reads files
