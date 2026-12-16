@@ -8,11 +8,11 @@ includes:
 
 parameters:
     level: 8
-    # Analyse as PHP 8.6, the declared floor and the one PHP CI runs. Without
-    # a pin PHPStan analyses using whatever PHP runs it, so a developer and
-    # CI disagree.
+    # Analyse across the supported range: 8.5 is the declared floor, 8.6 what
+    # the sites run. Without a pin PHPStan analyses using whatever PHP runs it,
+    # so a developer and CI disagree.
     phpVersion:
-        min: 80600
+        min: 80500
         max: 80600
     # PHPStan 2 proves a condition dead when PHPDoc says it cannot happen.
     # In WordPress plugin code PHPDoc is aspirational: values arrive from

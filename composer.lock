@@ -4,25 +4,25 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "d387176a99841600e28d3de03bc7654e",
+    "content-hash": "62ef259e25e4f9ac6d2b7c494352b85b",
     "packages": [
         {
             "name": "bleedingdeacons/beacon",
-            "version": "v1.2.0",
+            "version": "v1.3.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bleedingdeacons/beacon.git",
-                "reference": "06decd0c9f6e524180a6360d935f271114e08b05"
+                "reference": "df969f645aeda33825182353e7c88c356623200e"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bleedingdeacons/beacon/zipball/06decd0c9f6e524180a6360d935f271114e08b05",
-                "reference": "06decd0c9f6e524180a6360d935f271114e08b05",
+                "url": "https://api.github.com/repos/bleedingdeacons/beacon/zipball/df969f645aeda33825182353e7c88c356623200e",
+                "reference": "df969f645aeda33825182353e7c88c356623200e",
                 "shasum": ""
             },
             "require": {
                 "bleedingdeacons/scribe": "^1.1",
-                "php": ">=8.6",
+                "php": ">=8.5",
                 "psr/container": "^2.0"
             },
             "require-dev": {
@@ -89,27 +89,27 @@
             ],
             "description": "Call-forwarding contracts, models, HTTP transport, capabilities and REST controller, shared by Tamar and Trusted. A Composer library, not a WordPress plugin.",
             "support": {
-                "source": "https://github.com/bleedingdeacons/beacon/tree/v1.2.0",
+                "source": "https://github.com/bleedingdeacons/beacon/tree/v1.3.0",
                 "issues": "https://github.com/bleedingdeacons/beacon/issues"
             },
-            "time": "2026-12-16T02:40:06+00:00"
+            "time": "2026-12-16T05:07:36+00:00"
         },
         {
             "name": "bleedingdeacons/scribe",
-            "version": "v1.1.0",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bleedingdeacons/scribe.git",
-                "reference": "1d78c266dbe6b000058fc0fe85f340d704148071"
+                "reference": "efc4dc8d917528e93f2a3ba0444b4bdeca76ba5d"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bleedingdeacons/scribe/zipball/1d78c266dbe6b000058fc0fe85f340d704148071",
-                "reference": "1d78c266dbe6b000058fc0fe85f340d704148071",
+                "url": "https://api.github.com/repos/bleedingdeacons/scribe/zipball/efc4dc8d917528e93f2a3ba0444b4bdeca76ba5d",
+                "reference": "efc4dc8d917528e93f2a3ba0444b4bdeca76ba5d",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.6"
+                "php": ">=8.5"
             },
             "require-dev": {
                 "pestphp/pest": "^5.2",
@@ -169,10 +169,10 @@
             ],
             "description": "The logging contract for the Bleeding Deacons suite: the Logger and LoggerProvider interfaces, the registry a logging plugin attaches to, the HasLogger trait every plugin logs through, and a PHP error log fallback. A Composer library, not a WordPress plugin.",
             "support": {
-                "source": "https://github.com/bleedingdeacons/scribe/tree/v1.1.0",
+                "source": "https://github.com/bleedingdeacons/scribe/tree/v1.2.0",
                 "issues": "https://github.com/bleedingdeacons/scribe/issues"
             },
-            "time": "2026-12-15T23:25:27+00:00"
+            "time": "2026-12-16T04:56:02+00:00"
         },
         {
             "name": "psr/container",
@@ -5042,7 +5042,7 @@
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
-        "php": ">=8.6",
+        "php": ">=8.5",
         "ext-dom": "*",
         "ext-libxml": "*",
         "ext-openssl": "*"
