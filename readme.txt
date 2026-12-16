@@ -3,8 +3,8 @@ Contributors: thebleedingdeacons
 Tags: call-forwarding, telephony, pbx, beacon, tamar-telecommunications
 Requires at least: 6.1
 Tested up to: 7.1.1
-Stable tag: 1.13.3
-Build date: 2026/12/16 02:54:42
+Stable tag: 1.14.0
+Build date: 2026/12/16 05:44:29
 Requires PHP: 8.5
 License: MIT (Modified — No Resale)
 
