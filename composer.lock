@@ -4,31 +4,32 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "693237fb9925549b94e8c1dc5ebbb8a6",
+    "content-hash": "d387176a99841600e28d3de03bc7654e",
     "packages": [
         {
             "name": "bleedingdeacons/beacon",
-            "version": "v1.0.1",
+            "version": "v1.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bleedingdeacons/beacon.git",
-                "reference": "c5e3d99a627ce2cfae960636ed69bfbd907477d4"
+                "reference": "06decd0c9f6e524180a6360d935f271114e08b05"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bleedingdeacons/beacon/zipball/c5e3d99a627ce2cfae960636ed69bfbd907477d4",
-                "reference": "c5e3d99a627ce2cfae960636ed69bfbd907477d4",
+                "url": "https://api.github.com/repos/bleedingdeacons/beacon/zipball/06decd0c9f6e524180a6360d935f271114e08b05",
+                "reference": "06decd0c9f6e524180a6360d935f271114e08b05",
                 "shasum": ""
             },
             "require": {
-                "php": ">=8.4",
+                "bleedingdeacons/scribe": "^1.1",
+                "php": ">=8.6",
                 "psr/container": "^2.0"
             },
             "require-dev": {
                 "bleedingdeacons/wp-mocks": "^3.0",
                 "mockery/mockery": "^1.4",
                 "pestphp/pest": "^5.2",
-                "phpstan/phpstan": "^2.0",
+                "phpstan/phpstan": "^2.3",
                 "phpunit/phpunit": "^13.0",
                 "squizlabs/php_codesniffer": "^4.0",
                 "szepeviktor/phpstan-wordpress": "^2.0"
@@ -88,10 +89,10 @@
             ],
             "description": "Call-forwarding contracts, models, HTTP transport, capabilities and REST controller, shared by Tamar and Trusted. A Composer library, not a WordPress plugin.",
             "support": {
-                "source": "https://github.com/bleedingdeacons/beacon/tree/v1.0.1",
+                "source": "https://github.com/bleedingdeacons/beacon/tree/v1.2.0",
                 "issues": "https://github.com/bleedingdeacons/beacon/issues"
             },
-            "time": "2026-10-09T00:10:13+00:00"
+            "time": "2026-12-16T02:40:06+00:00"
         },
         {
             "name": "bleedingdeacons/scribe",
