@@ -54,9 +54,10 @@ use Tamar\Transport\ResumableSessionTransport;
  */
 final class HuntgroupCallForwardingService extends AbstractCallForwardingService
 {
-    use \Tamar\Logger\HasLogger;
-
-    /** Log to the shared "tamar" channel so log lines name the plugin. */
+    /**
+     * The channel for the logging this class inherits from Beacon. It cannot
+     * use Scribe's HasLogger as well: the two declare log() differently.
+     */
     protected static function logChannel(): string
     {
         return 'tamar';

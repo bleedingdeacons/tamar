@@ -107,8 +107,8 @@ add_action('plugins_loaded', function () {
          */
         do_action('tamar/loaded', \Tamar\Plugin::getContainer());
     } catch (\Exception $e) {
-        function_exists('wp_log')
-            ? wp_log('tamar')->error('Tamar Plugin Initialisation Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
+        class_exists(\Scribe\LoggerRegistry::class)
+            ? \Scribe\LoggerRegistry::channel('tamar')->error('Tamar Plugin Initialisation Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
             : error_log('Tamar Plugin Initialisation Error: ' . $e->getMessage());
 
         if (is_admin()) {
@@ -117,8 +117,8 @@ add_action('plugins_loaded', function () {
             });
         }
     } catch (\Throwable $e) {
-        function_exists('wp_log')
-            ? wp_log('tamar')->critical('Tamar Plugin Fatal Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
+        class_exists(\Scribe\LoggerRegistry::class)
+            ? \Scribe\LoggerRegistry::channel('tamar')->critical('Tamar Plugin Fatal Error: ' . $e->getMessage(), ['exception' => $e->getMessage(), 'trace' => $e->getTraceAsString()])
             : error_log('Tamar Plugin Fatal Error: ' . $e->getMessage());
     }
 });

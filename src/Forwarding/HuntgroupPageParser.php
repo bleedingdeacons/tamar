@@ -61,7 +61,7 @@ use Beacon\Forwarding\Interfaces\ForwardingException;
  */
 final class HuntgroupPageParser
 {
-    use \Tamar\Logger\HasLogger;
+    use \Scribe\HasLogger;
 
     /** Log to the shared "tamar" channel so log lines name the plugin. */
     protected static function logChannel(): string
