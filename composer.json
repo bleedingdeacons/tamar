@@ -17,14 +17,19 @@
         {
             "type": "vcs",
             "url": "https://github.com/bleedingdeacons/wp-mocks"
+        },
+        {
+            "type": "vcs",
+            "url": "https://github.com/bleedingdeacons/scribe"
         }
     ],
     "require": {
         "php": ">=8.6",
-        "ext-openssl": "*",
         "ext-dom": "*",
         "ext-libxml": "*",
+        "ext-openssl": "*",
         "bleedingdeacons/beacon": "^1.0",
+        "bleedingdeacons/scribe": "^1.1",
         "psr/container": "^2.0"
     },
     "require-dev": {

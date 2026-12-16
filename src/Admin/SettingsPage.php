@@ -40,7 +40,7 @@ use Tamar\Forwarding\HuntgroupDefaults;
  */
 final class SettingsPage
 {
-    use \Tamar\Logger\HasLogger;
+    use \Scribe\HasLogger;
 
     /** Log to the shared "tamar" channel so log lines name the plugin. */
     protected static function logChannel(): string

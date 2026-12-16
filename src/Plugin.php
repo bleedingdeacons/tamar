@@ -32,7 +32,7 @@ use Tamar\Forwarding\HuntgroupPublishFilter;
  */
 class Plugin
 {
-    use \Tamar\Logger\HasLogger;
+    use \Scribe\HasLogger;
 
     protected static function logChannel(): string
     {
